@@ -1,7 +1,6 @@
 # Ignore Node.js dependencies and outputs
 node_modules/
 dist/
-.env
 
 # Ignore logs
 *.log
@@ -15,3 +14,4 @@ branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
 .gitignore
+config.bat
